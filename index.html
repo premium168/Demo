@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>SM Digital</title>
+  <link rel="stylesheet" href="/code/style.css" />
+  <link rel="icon" href="/icon/home/headlogo.png" type="image/png" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="header-left">
+      <img src="/icon/home/headlogo.png" alt="Logo" />
+    </div>
+
+    <div class="header-center">
+      <button class="tool-btn" data-panel="home" aria-label="home">
+        <img src="/icon/home/home.png" alt="home" />
+      </button>
+      <button class="tool-btn" data-panel="store" aria-label="store">
+        <img src="/icon/home/websiteicon.png" alt="store" />
+      </button>
+      <button class="tool-btn" data-panel="service" aria-label="service">
+        <img src="/icon/home/serviceicon.png" alt="service" />
+      </button>
+    </div>
+  </header>
+
+  <div class="panel-container">
+    <!-- ✅ Panel 1: Home (All Posts from All Channels) -->
+    <div class="panel active" id="home">
+      <div class="posts-feed">
+        <!-- Posts will be rendered here by JavaScript -->
+      </div>
+    </div>
+
+    
+    <!-- Panel 2: Store -->
+    <div class="panel" id="store">
+  <div class="store-tabs-container">
+    <div class="store-tabs">
+      <button class="tab-item active" onclick="switchStoreTab('license')">ឡាយសិន</button>
+      <button class="tab-item" onclick="switchStoreTab('design')">ឌីហ្សាញ</button>
+      <button class="tab-item" onclick="switchStoreTab('video')">វីដេអូ</button>
+      <button class="tab-item" onclick="switchStoreTab('website')">វេបសាយ</button>
+    </div>
+  </div>
+
+  <div id="tab-license" class="store-tab-content active">
+    <div class="store-header"><p>សេវាកម្មឡាយសិនកម្មវិធី</p></div>
+    <div class="box">
+      <div class="item product-open" data-product="capcut_pro" role="button" tabindex="0">
+        <img src="/img/store/p9.jpg" alt="CapCut Pro">
+        <div class="info"><h3>CapCut Pro</h3><p><span>$2.99</span> | គម្រោងមួយខែ</p></div>
+      </div>
+      <div class="item product-open" data-product="telegram" role="button" tabindex="0">
+        <img src="/img/store/p4.jpg" alt="Telegram Premium">
+        <div class="info"><h3>Telegram Premium</h3><p><span>$15.99+</span> | គម្រោងមាន៣</p></div>
+      </div>
+      <div class="item product-open" data-product="gemini" role="button" tabindex="0">
+        <img src="/img/store/p7.jpg" alt="Gemini Pro">
+        <div class="info"><h3>Gemini Pro</h3><p><span>$15</span> | គម្រោងមួយឆ្នាំ</p></div>
+      </div>
+      <div class="item product-open" data-product="canva_pro" role="button" tabindex="0">
+        <img src="/img/store/p1.jpg" alt="Canva Pro Premium">
+        <div class="info"><h3>Canva Pro</h3><p><span>$5.00</span> | គម្រោងមួយឆ្នាំ</p></div>
+      </div>
+      
+      <div class="item product-open" data-product="chatgpt_plus" role="button" tabindex="0">
+        <img src="/img/store/p2.jpg" alt="ChatGPT Plus">
+        <div class="info"><h3>ChatGPT Plus</h3><p><span>$4.99</span> | គម្រោងមួយខែ</p></div>
+      </div>
+      <div class="item product-open" data-product="windows_11_pro" role="button" tabindex="0">
+        <img src="/img/store/p3.jpg" alt="Windows 11 Pro">
+        <div class="info"><h3>Windows 11 Pro</h3><p><span>$5.00</span> | គម្រោងមួយជីវិត</p></div>
+      </div>
+      <div class="item product-open" data-product="netflix_premium" role="button" tabindex="0">
+        <img src="/img/store/p5.jpg" alt="Netflix Premium">
+        <div class="info"><h3>Netflix Premium</h3><p><span>$3.00</span> | គម្រោងប្រចាំខែ</p></div>
+      </div>
+      <div class="item product-open" data-product="microsoft_office" role="button" tabindex="0">
+        <img src="/img/store/p8.jpg" alt="Microsoft Office 365">
+        <div class="info"><h3>Office 365</h3><p><span>$9.00</span> | គម្រោងមួយឆ្នាំ</p></div>
+      </div>
+    </div>
+    <center class="btm-store">
+      ទំនិញមានតែប៉ុណ្ណេះទេឥឡូវនេះ!
+    </center>
+  </div>
+
+  <div id="tab-design" class="store-tab-content">
+  <div class="service-global-header">
+    <b>Creative Design</b>
+    <p>នាំយកគំនិតរបស់អ្នកមកឌីហ្សាញជាមួយយើង អ្នកនិងបញ្ចប់ទៅវិញជាមួយឱកាសគោលដៅ!</p>
+  </div>
+
+  <div class="design-global-grid">
+    <div class="global-card featured">
+  <div class="card-badge kh-bold">Popular</div>
+  <div class="card-icon-wrap">
+    <img src="/icon/home/social.png" alt="Social Media">
+  </div>
+  <div class="card-body">
+    <div class="kh-mid card-title"><p>Social Media Poster</p> </div>
+    <ul class="feature-list">
+      <li class="kh-regular"><img src="/icon/home/tick.png"/> កំណត់ទំហំតាមបំណងរបស់អ្នក</li>
+      <li class="kh-regular"><img src="/icon/home/tick.png"/> គុណភាពក្រាហ្វិកច្បាស់កម្រិតខ្ពស់</li>
+      <li class="kh-regular"><img src="/icon/home/tick.png"/> អាចកែសម្រួលបាន ៣ដងឥតគិតថ្លៃ</li>
+      <li class="kh-regular"><img src="/icon/home/tick.png"/> រយៈពេលបញ្ចប់ការងារត្រឹម 48ម៉ោង</li>
+      <li class="kh-regular"><img src="/icon/home/tick.png"/> ការរចនាបង្ហាញពីគោលដៅរបស់អ្នក</li>
+      <li class="kh-regular"><img src="/icon/home/tick.png"/> អាចយកជាហ្វាល់ប្រភេទណាក៏បាន</li>
+    </ul>
+    <div class="card-footer">
+      <span class="price-text kh-regular">Starting at <b class="kh-mid">$5.00+</b></span>
+      <button class="global-btn-order kh-bold" onclick="window.open('https://t.me/smservicekh')">Get Started</button>
+    </div>
+  </div>
+</div>
+
+<div class="global-card">
+  <div class="card-icon-wrap">
+    <img src="/icon/home/designicon.png" alt="Branding">
+  </div>
+  <div class="card-body">
+    <div class="kh-mid card-title"><p>Logo & Branding</p></div>
+    <ul class="feature-list">
+      <li class="kh-regular"><img src="/icon/home/tick.png"/> រចនាម៉ូដ Logo ថ្មីប្លែកមិនច្រឡំគេ</li>
+      <li class="kh-regular"><img src="/icon/home/tick.png"/> បង្កើតអត្តសញ្ញាណម៉ាកយីហោ</li>
+      <li class="kh-regular"><img src="/icon/home/tick.png"/> រចនានាមប័ណ្ណ (Business Card)</li>
+      <li class="kh-regular"><img src="/icon/home/tick.png"/> ផ្តល់ជូនហ្វាល់មេ (AI, EPS, PNG)</li>
+      <li class="kh-regular"><img src="/icon/home/tick.png"/> កំណត់ពណ៌ និងហ្វុនតាមស្តង់ដារ</li>
+    </ul>
+    <div class="card-footer">
+      <span class="price-text kh-regular">Starting at <b class="kh-mid">$25.00+</b></span>
+      <button class="global-btn-order kh-bold" onclick="window.open('https://t.me/smservicekh')">Get Started</button>
+    </div>
+  </div>
+</div>
+
+<div class="global-card">
+  <div class="card-icon-wrap">
+    <img src="/icon/home/uxuiicon.png" alt="UI/UX">
+  </div>
+  <div class="card-body">
+    <div class="kh-mid card-title"><p>App & Web UI/UX</p></div>
+    <ul class="feature-list">
+      <li class="kh-regular"><img src="/icon/home/tick.png"/> រចនាផ្ទៃកម្មវិធីទំនើប (Modern UI)</li>
+      <li class="kh-regular"><img src="/icon/home/tick.png"/> ផ្តោតលើបទពិសោធន៍អ្នកប្រើ (UX)</li>
+      <li class="kh-regular"><img src="/icon/home/tick.png"/> រចនាសម្រាប់ Mobile និង Desktop</li>
+      <li class="kh-regular"><img src="/icon/home/tick.png"/> ផ្តល់ជូនហ្វាល់ដើមពីកម្មវិធី Figma</li>
+      <li class="kh-regular"><img src="/icon/home/tick.png"/> រៀបចំ Prototype សម្រាប់តេស្តសាកល្បង</li>
+    </ul>
+    <div class="card-footer">
+      <span class="price-text kh-regular">Starting at <b class="kh-mid">$50.00+</b></span>
+      <button class="global-btn-order kh-bold" onclick="window.open('https://t.me/smservicekh')">Get Started</button>
+    </div>
+  </div>
+</div>
+  </div>
+</div>
+
+ <div id="tab-video" class="store-tab-content">
+  <div class="service-global-header">
+    <b>Video Editing</b>
+    <p>ចាប់ផ្តើមបង្កើនគុណភាពវីដេអូ និងទាក់ទាញចំណាប់អារម្មណ៍អតិថិជនគោលដៅរបស់អ្នក!</p>
+  </div>
+
+  <div class="design-global-grid">
+
+    <div class="global-card featured">
+      <div class="card-badge kh-bold">Popular</div>
+      <div class="card-icon-wrap">
+        <img src="/icon/home/videoservice1.png" alt="Short Video">
+      </div>
+      <div class="card-body">
+        <div class="kh-mid card-title"><p>Short Video</p> </div>
+        <ul class="feature-list">
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> សម្រាប់ TikTok, Reels, Shorts</li>
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> បន្ថែមអក្សររត់ (Captions)</li>
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> បន្ថែម Sound Effects</li>
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> កែសម្រួលបាន ៣ដង</li>
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> រយៈពេល ២៤-៤៨ ម៉ោង</li>
+        </ul>
+        <div class="card-footer">
+          <span class="price-text kh-regular">ចាប់ពី <b class="kh-mid">$5.00+</b></span>
+          <button class="global-btn-order kh-bold" onclick="window.open('https://t.me/smservicekh')">Get Started</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="global-card">
+      <div class="card-icon-wrap">
+        <img src="/icon/home/videoservice2.png" alt="YouTube Video">
+      </div>
+      <div class="card-body">
+        <div class="kh-mid card-title"><p>Full Content</p></div>
+        <ul class="feature-list">
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> កាត់ត YouTube ឬ Vlog</li>
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> សារ៉េពណ៌ (Color Grading)</li>
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> កាត់តម្រឹមប្លង់ឱ្យស្អាត</li>
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> កម្រិតច្បាស់ Full HD / 4K</li>
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> ហ្វ្រី Thumbnail ១សន្លឹក</li>
+        </ul>
+        <div class="card-footer">
+          <span class="price-text kh-regular">ចាប់ពី <b class="kh-mid">$15.00+</b></span>
+          <button class="global-btn-order kh-bold" onclick="window.open('https://t.me/smservicekh')">Get Started</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="global-card">
+      <div class="card-icon-wrap">
+        <img src="/icon/home/videoservice3.png" alt="Motion Graphics">
+      </div>
+      <div class="card-body">
+        <div class="kh-mid card-title"><p>Motion & Ads</p></div>
+        <ul class="feature-list">
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> វីដេអូផ្សាយពាណិជ្ជកម្ម</li>
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> ចលនាអក្សរ និងរូបភាព</li>
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> Visual Effects (VFX)</li>
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> គុណភាពកម្រិតខ្ពស់</li>
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> ស្តង់ដារក្រុមហ៊ុន</li>
+        </ul>
+        <div class="card-footer">
+          <span class="price-text kh-regular">ចាប់ពី <b class="kh-mid">$35.00+</b></span>
+          <button class="global-btn-order kh-bold" onclick="window.open('https://t.me/smservicekh')">Get Started</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div id="tab-website" class="store-tab-content">
+  <div class="service-global-header">
+    <b>Web Development</b>
+    <p>ប្តូរពីការបង្កើនអាជីវកម្មបែបបុរាណមកបង្កើតវត្តមានលើអ៊ីនធឺណិតប្រកបដោយវិជ្ជាជីវៈ និងទំនុកចិត្ត!</p>
+  </div>
+
+  <div class="design-global-grid">
+
+    <div class="global-card featured">
+      <div class="card-badge kh-bold">Popular</div>
+      <div class="card-icon-wrap">
+        <img src="/icon/home/web1.png" alt="Landing Page">
+      </div>
+      <div class="card-body">
+        <div class="kh-mid card-title"><p>Landing Page</p> </div>
+        <ul class="feature-list">
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> វេបសាយបង្ហាញផលិតផល</li>
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> រចនាទាក់ទាញ និងទាន់សម័យ</li>
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> ល្បឿនលឿនដាច់ពីវេបសាយដទៃ</li>
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> បង្ហាញមុខងារស្អាតលើទូរស័ព្ទដៃ</li>
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> ភ្ជាប់ទំនាក់ទំនងរហ័សទាន់ចិត្ត</li>
+        </ul>
+        <div class="card-footer">
+          <span class="price-text kh-regular">ចាប់ពី <b class="kh-mid">$10.00+</b></span>
+          <button class="global-btn-order kh-bold" onclick="window.open('https://t.me/smservicekh')">Get Started</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="global-card">
+      <div class="card-icon-wrap">
+        <img src="/icon/home/web2.png" alt="Business Website">
+      </div>
+      <div class="card-body">
+        <div class="kh-mid card-title"><p>Business Web</p></div>
+        <ul class="feature-list">
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> វេបសាយក្រុមហ៊ុនផ្លូវការ</li>
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> រចនាសម្ព័ន្ធច្រើនទំព័រច្បាស់លាស់</li>
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> រៀបចំប្រព័ន្ធគ្រប់គ្រងទិន្នន័យ</li>
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> បង្កើនប្រសិទ្ធភាពលើ Google</li>
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> រួមបញ្ចូលសេវាកម្មថែទាំ១ឆ្នាំ</li>
+        </ul>
+        <div class="card-footer">
+          <span class="price-text kh-regular">ចាប់ពី <b class="kh-mid">$250.00+</b></span>
+          <button class="global-btn-order kh-bold" onclick="window.open('https://t.me/smservicekh')">Get Started</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="global-card">
+      <div class="card-icon-wrap">
+        <img src="/icon/home/web3.png" alt="E-commerce">
+      </div>
+      <div class="card-body">
+        <div class="kh-mid card-title"><p>E-commerce</p></div>
+        <ul class="feature-list">
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> វេបសាយលក់ទំនិញអនឡាញ</li>
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> ប្រព័ន្ធគ្រប់គ្រងស្តុកស្វាយប្រវត្តិ</li>
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> ងាយស្រួលកុម្ម៉ង់ និងទូទាត់ប្រាក់</li>
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> ប្រព័ន្ធសុវត្ថិភាពទិន្នន័យខ្ពស់</li>
+          <li class="kh-regular"><img src="/icon/home/tick.png"/> របាយការណ៍លក់លម្អិតច្បាស់លាស់</li>
+        </ul>
+        <div class="card-footer">
+          <span class="price-text kh-regular">ចាប់ពី <b class="kh-mid">$450.00+</b></span>
+          <button class="global-btn-order kh-bold" onclick="window.open('https://t.me/smservicekh')">Get Started</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</div>
+
+    <!-- Panel 3: Service (9 Channels) -->
+    <div class="panel" id="service">
+      <div class="service-container">
+        <!-- Slider Section -->
+        <div class="infinite-slider">
+          <div class="slider-track" id="sliderTrack">
+            <img src="/img/banner1.jpg" alt="Cover 1">
+            <img src="/img/banner2.jpg" alt="Cover 2">
+            <img src="/img/banner3.jpg" alt="Cover 3">
+            <img src="/img/banner1.jpg" alt="Cover 1">
+          </div>
+        </div>
+
+        <!-- Grid Section (9 Channels) -->
+        <div class="category-grid" id="categoryGrid">
+          <!-- 9 channels will be rendered here by JavaScript -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Detail Panel (Channel Detail View) -->
+    <!-- Detail Panel -->
+<div class="category-detail-panel" id="categoryDetailPanel">
+  <div class="detail-header">
+    <button onclick="closeCategoryDetail()" class="back-btn-detail">
+      <img src="/icon/home/backicon.png" alt="Back">
+    </button>
+    <span id="detailTitle" style="color:white; margin-left:10px;">Category</span>
+  </div>
+  <div class="detail-cover-container">
+    <img src="" id="detailCover">
+  </div>
+  <div class="detail-category-info">
+    <h2 class="detail-category-name" id="detailCategoryName">Category Name</h2>
+    <button class="detail-category-btn" onclick="window.open('https://t.me/smservicekh')">
+      ទិញឥឡូវនេះ
+    </button>
+  </div>
+  <div class="detail-content">
+    <div id="categoryFeed" class="posts-feed"></div>
+  </div>
+</div>
+
+  <!-- Product modal (sheet) -->
+  <div class="product-modal" id="productModal" aria-hidden="true">
+    <div class="pm-backdrop" data-close="1" aria-hidden="true"></div>
+    <div class="pm-dialog" role="dialog" aria-modal="true" aria-label="Product detail">
+      <button class="pm-close" type="button" aria-label="Close"><span><img src="/icon/home/backicon.png" alt="" style="width: 21px;"></span></button>
+      <div class="pm-content">
+        <div id="pmContent" class="content-store"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/code/app.js"></script>
+</body>
+</html>
